@@ -100,9 +100,6 @@ html[lang="en"] .hero h1 { text-wrap: balance; }
 .facts div { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.1fr); gap: .7rem; padding: .64rem 0; border-bottom: 1px solid var(--line); }
 dt { font-weight: 650; }
 .facts dd { color: var(--quiet); }
-.tuition { margin-top: 0; margin-bottom: .85rem; }
-.tuition div { grid-template-columns: minmax(0, 1fr) auto; }
-.tuition dd { font-weight: 650; white-space: nowrap; }
 details { border-bottom: 1px solid var(--line); }
 details p { padding: 0 .45rem .8rem; color: var(--quiet); }
 summary { cursor: pointer; padding: .55rem .45rem; font-weight: 650; }
@@ -128,7 +125,6 @@ summary [lang="en"] { color: var(--quiet); font-size: .9rem; margin-left: .5rem;
 .related-programmes { margin-block: 0 2rem; border: 1px solid var(--line); border-radius: .55rem; }
 .related-programmes > summary { padding: .85rem 1rem; overflow-wrap: anywhere; }
 .related-programmes .section { padding-block: clamp(1.8rem, 4vw, 3.4rem); }
-.related-rates .tuition { margin: .45rem .45rem .85rem; }
 .survey-section { background: var(--cream); }
 .survey-wrap { width: min(760px, 100% - 2 * var(--gutter)); margin-inline: auto; }
 .form-frame { display: block; width: 100%; height: clamp(600px, 115vh, 1100px); margin-top: 1.3rem; border: 1px solid var(--line); border-radius: .55rem; background: var(--white); }
