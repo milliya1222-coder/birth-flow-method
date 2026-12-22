@@ -35,17 +35,10 @@ const target = lang.getAttribute('href');
 function matchSection() { lang.href = target + location.hash; }
 matchSection();
 window.addEventListener('hashchange', matchSection);
-const form = document.querySelector('#interest');
-form.onsubmit = event => {
-  event.preventDefault();
-  const ja = document.documentElement.lang === 'ja';
-  const body = [...form.querySelectorAll('textarea,select')].filter(x => x.value.trim())
-    .map(x => x.parentNode.firstChild.textContent + '\n' + x.value.trim()).join('\n\n');
-  const status = form.querySelector('[role=status]');
-  if (!body) {
-    status.textContent = ja ? 'いずれかの項目にご回答ください。' : 'Please answer at least one question.';
-    return;
-  }
-  status.textContent = ja ? 'メールが開かない場合は、下記のアドレスに直接お送りください。' : 'If your email app does not open, please use the address below.';
-  location.href = 'mailto:matriyoga@gmail.com?subject=BFM%20Nepal%20Immersion%202027&body=' + encodeURIComponent(body);
-};
+
+function openReading() {
+  const section = document.getElementById(location.hash.slice(1));
+  if (section && section.matches('#readings details')) section.open = true;
+}
+openReading();
+window.addEventListener('hashchange', openReading);
