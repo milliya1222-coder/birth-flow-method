@@ -36,9 +36,19 @@ function matchSection() { lang.href = target + location.hash; }
 matchSection();
 window.addEventListener('hashchange', matchSection);
 
-function openReading() {
-  const section = document.getElementById(location.hash.slice(1));
-  if (section && section.matches('#readings details')) section.open = true;
+// Preserve links shared before the readings became part of the main page.
+const previousSections = {
+  '#readings': 'about-bfm', '#reading-1': 'about-bfm', '#reading-2': 'immersion',
+  '#reading-3': 'learning', '#reading-4': 'sample', '#reading-5': 'junko'
+};
+function followSection() {
+  const id = previousSections[location.hash];
+  if (id) {
+    history.replaceState(null, '', '#' + id);
+    document.getElementById(id).scrollIntoView();
+    matchSection();
+  }
+  if (location.hash === '#story') document.getElementById('story').open = true;
 }
-openReading();
-window.addEventListener('hashchange', openReading);
+followSection();
+window.addEventListener('hashchange', followSection);
