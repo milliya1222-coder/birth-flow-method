@@ -103,3 +103,28 @@ html:lang(en) h1 br{display:none}
 }
 @media(min-width:761px){.flower{width:min(14vw,235px);left:max(-6.8vw,calc(50% - 833px));bottom:-1%}}
 @media(max-width:760px){html:lang(ja) h1{font-size:min(6.45vw,36px);letter-spacing:0;text-wrap:wrap}html:lang(ja) h2{font-size:min(6.5vw,30px)}.date{font-size:min(4.45vw,19px)}.hero p{letter-spacing:0}.scene{margin-left:16%}}
+
+/* Learning path and event invitations */
+.event-jump{display:inline-block;margin:18px 0 0 22px;color:var(--accent);font-size:15px}
+.path,.gatherings,.notice{display:grid;gap:5%;grid-template-columns:repeat(3,1fr);margin-top:48px;padding:0;list-style:none;margin-bottom:0}
+.path li,.gatherings article{margin:0;border-top:1px solid var(--line);padding-top:22px}
+.path a{display:flex;align-items:baseline;justify-content:space-between;text-decoration:none;color:var(--accent)}
+.path a:hover em{text-decoration:underline}
+.path em{font:italic 25px Georgia,serif}
+.path span,.edition{font-size:14px;color:var(--accent)}
+.path p,.notice p{margin:8px 0 0}
+#events{background:linear-gradient(145deg,#fffaf6,#fcf4ec)}
+#events h2{margin-bottom:14px}
+.invite{max-width:48em}
+.gatherings{grid-template-columns:1fr 1fr;gap:8%;margin-top:32px}
+.gatherings article{display:flex;flex-direction:column}
+.edition{margin-bottom:10px;letter-spacing:.08em}
+.gatherings a{margin-top:auto;align-self:flex-start}
+.notice{grid-template-columns:1fr auto;border-top:1px solid var(--line);padding-top:20px;align-items:center}
+.notice .btn{margin:0;text-align:center}
+.before{max-width:760px;margin:60px auto 0;padding:40px 6%;background:#f8eee7;border-radius:50px 4px}
+.before summary{font-size:17px}
+.before a{display:inline-block;margin-top:19px}
+@media(max-width:1210px){nav{gap:1.3vw}.bar{gap:1.5vw}.event-jump{margin-left:12px}}
+@media(max-width:1060px){#menu{display:block;font-size:22px}nav{display:none}nav.active{display:grid;position:absolute;left:0;right:0;top:100%;background:var(--paper);padding:20px 6% 35px;gap:13px;box-shadow:0 14px 18px #14261e22}}
+@media(max-width:840px){.path,.gatherings,.notice{grid-template-columns:1fr;gap:24px;margin-top:32px}.notice .btn{justify-self:start}.before{margin-top:36px;padding:32px 7%}.event-jump{font-size:14px;margin-left:0;display:table}}
